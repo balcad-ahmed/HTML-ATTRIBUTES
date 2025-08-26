@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Elements, Tags & Attributes Reference</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            margin: 25px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #6a11cb;
+            color: #333;
+        }
+        
+        h3 {
+            font-size: 1.4rem;
+            margin: 20px 0 10px;
+            color: #6a11cb;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card h3 {
+            color: #2575fc;
+            margin-top: 0;
+        }
+        
+        .example {
+            background-color: #f8f9fa;
+            border-left: 4px solid #6a11cb;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: auto;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .tag {
+            display: inline-block;
+            background-color: #e9ecef;
+            color: #495057;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+        }
+        
+        .attribute {
+            color: #e83e8c;
+        }
+        
+        .value {
+            color: #20c997;
+        }
+        
+        .tag-name {
+            color: #6f42c1;
+        }
+        
+        .note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #343a40;
+            color: white;
+            border-radius: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>HTML Elements, Tags & Attributes Reference</h1>
+            <p>A comprehensive guide to HTML with examples and explanations</p>
+        </header>
+        
+        <section>
+            <h2>Basic HTML Structure</h2>
+            <div class="example">
+                &lt;!DOCTYPE html&gt;<br>
+                &lt;html lang="en"&gt;<br>
+                &lt;head&gt;<br>
+                &nbsp;&nbsp;&lt;meta charset="UTF-8"&gt;<br>
+                &nbsp;&nbsp;&lt;title&gt;Page Title&lt;/title&gt;<br>
+                &lt;/head&gt;<br>
+                &lt;body&gt;<br>
+                &nbsp;&nbsp;&lt;h1&gt;My Heading&lt;/h1&gt;<br>
+                &nbsp;&nbsp;&lt;p&gt;My paragraph.&lt;/p&gt;<br>
+                &lt;/body&gt;<br>
+                &lt;/html&gt;
+            </div>
+        </section>
+        
+        <h2>Common HTML Elements and Tags</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Text Elements</h3>
+                <p><span class="tag">&lt;h1&gt;</span> to <span class="tag">&lt;h6&gt;</span>: Headings</p>
+                <p><span class="tag">&lt;p&gt;</span>: Paragraph</p>
+                <p><span class="tag">&lt;span&gt;</span>: Inline container</p>
+                <p><span class="tag">&lt;br&gt;</span>: Line break</p>
+                <p><span class="tag">&lt;hr&gt;</span>: Horizontal rule</p>
+            </div>
+            
+            <div class="card">
+                <h3>Formatting Elements</h3>
+                <p><span class="tag">&lt;strong&gt;</span>: <strong>Important text</strong></p>
+                <p><span class="tag">&lt;em&gt;</span>: <em>Emphasized text</em></p>
+                <p><span class="tag">&lt;mark&gt;</span>: <mark>Marked text</mark></p>
+                <p><span class="tag">&lt;small&gt;</span>: <small>Smaller text</small></p>
+                <p><span class="tag">&lt;code&gt;</span>: <code>Code snippet</code></p>
+            </div>
+            
+            <div class="card">
+                <h3>Link & Media Elements</h3>
+                <p><span class="tag">&lt;a&gt;</span>: Hyperlink</p>
+                <p><span class="tag">&lt;img&gt;</span>: Image</p>
+                <p><span class="tag">&lt;audio&gt;</span>: Audio content</p>
+                <p><span class="tag">&lt;video&gt;</span>: Video content</p>
+                <p><span class="tag">&lt;iframe&gt;</span>: Inline frame</p>
+            </div>
+            
+            <div class="card">
+                <h3>List Elements</h3>
+                <p><span class="tag">&lt;ul&gt;</span>: Unordered list</p>
+                <p><span class="tag">&lt;ol&gt;</span>: Ordered list</p>
+                <p><span class="tag">&lt;li&gt;</span>: List item</p>
+                <p><span class="tag">&lt;dl&gt;</span>: Description list</p>
+                <p><span class="tag">&lt;dt&gt;</span>: Description term</p>
+            </div>
+            
+            <div class="card">
+                <h3>Table Elements</h3>
+                <p><span class="tag">&lt;table&gt;</span>: Table</p>
+                <p><span class="tag">&lt;tr&gt;</span>: Table row</p>
+                <p><span class="tag">&lt;th&gt;</span>: Table header</p>
+                <p><span class="tag">&lt;td&gt;</span>: Table data</p>
+                <p><span class="tag">&lt;caption&gt;</span>: Table caption</p>
+            </div>
+            
+            <div class="card">
+                <h3>Form Elements</h3>
+                <p><span class="tag">&lt;form&gt;</span>: Form container</p>
+                <p><span class="tag">&lt;input&gt;</span>: Input field</p>
+                <p><span class="tag">&lt;textarea&gt;</span>: Multiline input</p>
+                <p><span class="tag">&lt;select&gt;</span>: Dropdown list</p>
+                <p><span class="tag">&lt;button&gt;</span>: Clickable button</p>
+            </div>
+        </div>
+        
+        <h2>Common HTML Attributes</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Core Attributes</h3>
+                <p><span class="attribute">id</span>: Unique identifier</p>
+                <p><span class="attribute">class</span>: Space-separated class names</p>
+                <p><span class="attribute">style</span>: Inline CSS styles</p>
+                <p><span class="attribute">title</span>: Extra information (tooltip)</p>
+            </div>
+            
+            <div class="card">
+                <h3>Link Attributes</h3>
+                <p><span class="attribute">href</span>: URL the link points to</p>
+                <p><span class="attribute">target</span>: Where to open the link</p>
+                <p><span class="attribute">download</span>: Prompts to save when clicked</p>
+                <p><span class="attribute">rel</span>: Relationship between documents</p>
+            </div>
+            
+            <div class="card">
+                <h3>Image Attributes</h3>
+                <p><span class="attribute">src</span>: Image source URL</p>
+                <p><span class="attribute">alt</span>: Alternative text</p>
+                <p><span class="attribute">width</span>: Image width</p>
+                <p><span class="attribute">height</span>: Image height</p>
+            </div>
+            
+            <div class="card">
+                <h3>Form Attributes</h3>
+                <p><span class="attribute">action</span>: Where to send form data</p>
+                <p><span class="attribute">method</span>: HTTP method (GET/POST)</p>
+                <p><span class="attribute">name</span>: Name of the form element</p>
+                <p><span class="attribute">placeholder</span>: Short hint for input field</p>
+            </div>
+        </div>
+        
+        <h2>Detailed Examples</h2>
+        
+        <h3>Link Example</h3>
+        <div class="example">
+            &lt;a href="https://www.example.com" target="_blank" title="Visit Example.com"&gt;Visit Example&lt;/a&gt;
+        </div>
+        
+        <h3>Image Example</h3>
+        <div class="example">
+            &lt;img src="image.jpg" alt="Description of image" width="500" height="300"&gt;
+        </div>
+        
+        <h3>Form Example</h3>
+        <div class="example">
+            &lt;form action="/submit" method="post"&gt;<br>
+            &nbsp;&nbsp;&lt;label for="fname"&gt;First name:&lt;/label&gt;<br>
+            &nbsp;&nbsp;&lt;input type="text" id="fname" name="fname" placeholder="Enter your name"&gt;<br>
+            &nbsp;&nbsp;&lt;input type="submit" value="Submit"&gt;<br>
+            &lt;/form&gt;
+        </div>
+        
+        <div class="note">
+            <p><strong>Note:</strong> This is not an exhaustive list of all HTML elements and attributes, but it covers the most commonly used ones. HTML5 continues to evolve with new elements and attributes being added over time.</p>
+        </div>
+        
+        <footer>
+            <p>HTML Reference Guide | Created with pure HTML and CSS</p>
+        </footer>
+    </div>
+</body>
+</html>
